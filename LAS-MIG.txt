@@ -1,0 +1,15 @@
+TJOCKISARNA I PIZZERIAN
+
+1. Packa upp hela ZIP-filen.
+2. Öppna index.html i Chrome, Edge, Firefox eller Safari.
+
+Redigera webbplatsen
+- index.html innehåller sidans rubriker, länkar, filmkort och filmhandlingar.
+- site.css styr layout, färger, typsnitt och bildton.
+- site.js innehåller rollistan, förhandsvisningen och sidans interaktioner.
+- assets innehåller loggan, webbplatsens bilder och typsnittet.
+
+Knappen Redigera förhandsvisning låter dig prova bilder, filmtexter och datum.
+De ändringarna sparas i webbläsaren. Välj Hämta utkast om du vill spara
+en kopia av ändringarna som JSON. Redigera webbfilerna för att göra en ändring
+som följer med webbplatsen när du kopierar den till en annan dator.
