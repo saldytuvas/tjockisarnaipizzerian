@@ -217,7 +217,7 @@ document.addEventListener("keydown", (event) => {
     menuToggle.focus();
   }
 });
-matchMedia("(max-width: 700px)").addEventListener("change", () => setMenu(false));
+matchMedia("(max-width: 1000px)").addEventListener("change", () => setMenu(false));
 
 if (previewMode) setupEditor();
 else {
