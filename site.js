@@ -32,7 +32,7 @@ const portraitSources = [
   "assets/amo-recept-portratt.webp",
   null,
   null,
-  "assets/kurdiska-kebab-kungen-krona.webp"
+  "assets/kurdiska-kebab-kungen-mossa.webp"
 ];
 
 const scenes = [

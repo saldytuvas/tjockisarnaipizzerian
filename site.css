@@ -141,7 +141,7 @@ h2 em { color: var(--gold); font-style: normal; }
   mask-image: radial-gradient(ellipse 50% 59% at 51% 39%, #000 82%, transparent);
 }
 .gallery-art img, .gallery-large img { filter: saturate(.58) sepia(.13) contrast(.93); }
-:is(.portrait, .character-photo) img[src="assets/kurdiska-kebab-kungen-krona.webp"] { filter: saturate(.74) contrast(.88) brightness(1.13); }
+:is(.portrait, .character-photo) img[src="assets/kurdiska-kebab-kungen-mossa.webp"] { filter: saturate(.74) contrast(.88) brightness(1.13); }
 .hero::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, var(--bg) 0%, transparent 42%), linear-gradient(90deg, #081222f5 0%, #081222d6 29%, #08122226 70%); }
 .hero-inner { min-height: clamp(40rem, 59vw, 54rem); display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding-block: 4rem; }
 .hero h1 { font-size: clamp(4.25rem, 10.5vw, 9.5rem); text-transform: uppercase; line-height: .82; letter-spacing: -.035em; margin: .15rem 0 1.65rem; text-shadow: 0 4px 25px #08122280; }
@@ -190,7 +190,7 @@ h2 em { color: var(--gold); font-style: normal; }
 .cast-card:hover, .gallery-card:hover { border-color: var(--gold); }
 .portrait { width: 100%; position: relative; overflow: hidden; aspect-ratio: .91; background: radial-gradient(ellipse at 50% 30%, var(--portrait-color), var(--deep) 73%); }
 .portrait img { object-position: 50% 35%; }
-.portrait img[src="assets/kurdiska-kebab-kungen-krona.webp"] { object-position: 50% 60%; }
+.portrait img[src="assets/kurdiska-kebab-kungen-mossa.webp"] { object-position: 50% 60%; }
 .portrait-placeholder {
   position: absolute;
   inset: 0;
